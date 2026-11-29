@@ -5,6 +5,7 @@
 ## 📌 About Me
 - 💡 <em>✏️ I never finds a UI attractive.</em>
 - 💡 <em>✏️ My jucards are behind the screen.</em>
+- 💡 <em>✏️ Yes I'm a backend developer.</em>
 - 💡 <em>✏️ Backend is fun</em>
 
 ## 📊 GitHub Stats & Trophies
